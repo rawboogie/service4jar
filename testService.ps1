@@ -1,0 +1,1 @@
+.\service4jar.exe 'C:\Program Files\service4jar\MyApp.conf' --console

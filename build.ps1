@@ -1,0 +1,1 @@
+.\Manage-JarService.ps1 build
